@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "RobotScraper - Advanced Hacker Edition",
+  "version": "1.0",
+  "description": "Advanced robots.txt analyzer with hacker-themed interface",
+  "permissions": ["tabs", "activeTab"],
+  "host_permissions": ["https://*/", "https://api.allorigins.win/*","http://*/*",
+  "https://*/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "RobotScraper"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
